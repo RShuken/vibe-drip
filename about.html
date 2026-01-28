@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Story — Vibe Drip</title>
+  <meta name="description" content="Born between Hongdae alleyways and bedroom mood boards. Korean-inspired streetwear for the soft and the sharp.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #1E1E24;
+    }
+
+    /* ---- Navigation ---- */
+    .vd-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10000;
+      background-color: #1E1E24;
+      border-bottom: 1px solid rgba(107, 107, 116, 0.18);
+    }
+
+    .vd-nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      height: 56px;
+    }
+
+    .vd-nav-wordmark {
+      font-family: 'Darker Grotesque', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #EDE8E3;
+      text-decoration: none;
+      line-height: 1;
+    }
+
+    .vd-nav-wordmark:hover {
+      color: #EDE8E3;
+    }
+
+    .vd-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .vd-nav-links a {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: #6B6B74;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .vd-nav-links a:hover {
+      color: #EDE8E3;
+    }
+
+    @media (max-width: 480px) {
+      .vd-nav-inner {
+        padding: 0 16px;
+        height: 50px;
+      }
+
+      .vd-nav-links {
+        gap: 18px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        flex-shrink: 0;
+      }
+
+      .vd-nav-links a {
+        font-size: 11px;
+        letter-spacing: 1.4px;
+        white-space: nowrap;
+      }
+
+      .vd-nav-wordmark {
+        font-size: 18px;
+        letter-spacing: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Shared navigation -->
+  <nav class="vd-nav" aria-label="Main navigation">
+    <div class="vd-nav-inner">
+      <a href="index.html" class="vd-nav-wordmark">VIBE DRIP</a>
+      <ul class="vd-nav-links">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="lookbook.html">Lookbook</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Original page content -->
+<style>
+  /* ============================================
+     VIBE DRIP — ABOUT PAGE
+     Korean-inspired GenZ grunge/alt indie streetwear
+     Self-contained WordPress Custom HTML block
+     ============================================ */
+
+  /* --- Google Fonts --- */
+  @import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Work+Sans:wght@200;300;400;500;600&display=swap');
+
+  /* --- Custom Properties --- */
+  .vd-about {
+    --charcoal-void: #1E1E24;
+    --deep-slate: #2E3038;
+    --bruised-lavender: #B8A9C9;
+    --washed-sage: #A3B5A6;
+    --dusty-rose: #C9A0A0;
+    --bone-white: #EDE8E3;
+    --muted-graphite: #6B6B74;
+    --faded-tangerine: #D4856A;
+
+    --font-display: 'Darker Grotesque', sans-serif;
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Work Sans', sans-serif;
+
+    --section-pad-x: 1.25rem;
+    --section-pad-y: 5rem;
+    --max-content: 1200px;
+    --border-subtle: 1px solid rgba(184, 169, 201, 0.12);
+  }
+
+  /* --- Reset scoped to block --- */
+  .vd-about,
+  .vd-about *,
+  .vd-about *::before,
+  .vd-about *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* --- Base container --- */
+  .vd-about {
+    position: relative;
+    width: 100%;
+    background-color: var(--charcoal-void);
+    color: var(--bone-white);
+    font-family: var(--font-body);
+    font-weight: 300;
+    line-height: 1.7;
+    font-size: 16px;
+    overflow: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* --- Film Grain Overlay --- */
+  .vd-about::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.04;
+    background-image:
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 200px 200px;
+  }
+
+  /* --- Grain on sections (scroll-aware, non-fixed fallback) --- */
+  .vd-about::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.03;
+    background-image:
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 256px 256px;
+  }
+
+  /* --- Utility: Section wrapper --- */
+  .vd-about .vd-section {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: var(--max-content);
+    margin: 0 auto;
+    padding: var(--section-pad-y) var(--section-pad-x);
+  }
+
+  .vd-about .vd-section--full {
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  /* --- Utility: Divider --- */
+  .vd-about .vd-divider {
+    width: 100%;
+    max-width: var(--max-content);
+    margin: 0 auto;
+    border: none;
+    border-top: var(--border-subtle);
+    position: relative;
+    z-index: 2;
+  }
+
+  /* --- Utility: Label tag --- */
+  .vd-about .vd-label {
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted-graphite);
+    margin-bottom: 1.5rem;
+  }
+
+  /* ============================================
+     SECTION 1: HERO
+     ============================================ */
+  .vd-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2.5rem;
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+  }
+
+  .vd-hero__title {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: clamp(4rem, 14vw, 10rem);
+    line-height: 0.85;
+    letter-spacing: -0.03em;
+    color: var(--bone-white);
+    text-transform: uppercase;
+  }
+
+  .vd-hero__title span {
+    display: block;
+    color: var(--bruised-lavender);
+    opacity: 0.4;
+    font-size: 0.45em;
+    letter-spacing: 0.12em;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+
+  .vd-hero__image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: var(--deep-slate);
+    border: var(--border-subtle);
+    overflow: hidden;
+    position: relative;
+  }
+
+  .vd-hero__image-inner {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.75rem;
+    color: var(--muted-graphite);
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .vd-hero__image-inner::before {
+    content: '';
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--muted-graphite);
+    border-radius: 50%;
+    opacity: 0.4;
+  }
+
+  /* ============================================
+     SECTION 2: BRAND ORIGIN
+     ============================================ */
+  .vd-origin {
+    padding-top: 4rem;
+    padding-bottom: 5rem;
+  }
+
+  .vd-origin__headline {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    line-height: 1.25;
+    color: var(--dusty-rose);
+    max-width: 680px;
+    margin-bottom: 3rem;
+    letter-spacing: -0.01em;
+  }
+
+  .vd-origin__body {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    max-width: 640px;
+    margin-left: auto;
+  }
+
+  .vd-origin__body p {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 1rem;
+    line-height: 1.85;
+    color: var(--bone-white);
+    opacity: 0.85;
+  }
+
+  .vd-origin__body p:last-child {
+    color: var(--washed-sage);
+    font-weight: 400;
+    opacity: 1;
+  }
+
+  /* ============================================
+     SECTION 3: BRAND VALUES
+     ============================================ */
+  .vd-values {
+    padding-top: 4rem;
+    padding-bottom: 5rem;
+  }
+
+  .vd-values__header {
+    margin-bottom: 3rem;
+  }
+
+  .vd-values__title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    color: var(--bone-white);
+    text-transform: lowercase;
+  }
+
+  /* Staggered grid container */
+  .vd-values__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  /* Individual value card */
+  .vd-values__card {
+    background-color: var(--deep-slate);
+    padding: 2rem 1.75rem;
+    border: var(--border-subtle);
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Subtle accent line on left */
+  .vd-values__card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 2px;
+    height: 100%;
+    opacity: 0.5;
+  }
+
+  .vd-values__card:nth-child(1)::before { background-color: var(--bruised-lavender); }
+  .vd-values__card:nth-child(2)::before { background-color: var(--faded-tangerine); }
+  .vd-values__card:nth-child(3)::before { background-color: var(--dusty-rose); }
+  .vd-values__card:nth-child(4)::before { background-color: var(--washed-sage); }
+  .vd-values__card:nth-child(5)::before { background-color: var(--bruised-lavender); }
+
+  .vd-values__card-number {
+    font-family: var(--font-display);
+    font-weight: 300;
+    font-size: 0.8125rem;
+    color: var(--muted-graphite);
+    margin-bottom: 1rem;
+    letter-spacing: 0.05em;
+  }
+
+  .vd-values__card-name {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    font-size: 1.25rem;
+    color: var(--bruised-lavender);
+    margin-bottom: 0.75rem;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  .vd-values__card-desc {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 0.9375rem;
+    line-height: 1.7;
+    color: var(--bone-white);
+    opacity: 0.8;
+  }
+
+  /* ============================================
+     SECTION 4: THE SPACE / STUDIO
+     ============================================ */
+  .vd-studio {
+    padding-top: 4rem;
+    padding-bottom: 5rem;
+  }
+
+  .vd-studio__headline {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    line-height: 0.9;
+    letter-spacing: -0.03em;
+    color: var(--bone-white);
+    text-transform: lowercase;
+    margin-bottom: 2.5rem;
+  }
+
+  .vd-studio__image {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background-color: var(--deep-slate);
+    border: var(--border-subtle);
+    margin-bottom: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.75rem;
+    color: var(--muted-graphite);
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .vd-studio__image::before {
+    content: '';
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--muted-graphite);
+    border-radius: 50%;
+    opacity: 0.4;
+  }
+
+  .vd-studio__text {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: clamp(1.125rem, 2.5vw, 1.375rem);
+    line-height: 1.6;
+    color: var(--washed-sage);
+    max-width: 480px;
+  }
+
+  /* ============================================
+     SECTION 5: CONNECT
+     ============================================ */
+  .vd-connect {
+    padding-top: 5rem;
+    padding-bottom: 6rem;
+  }
+
+  .vd-connect__title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    line-height: 0.9;
+    letter-spacing: -0.03em;
+    color: var(--bone-white);
+    text-transform: lowercase;
+    margin-bottom: 3rem;
+  }
+
+  .vd-connect__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .vd-connect__group-label {
+    font-family: var(--font-heading);
+    font-size: 0.6875rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted-graphite);
+    margin-bottom: 1rem;
+  }
+
+  .vd-connect__links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .vd-connect__links a {
+    font-family: var(--font-heading);
+    font-weight: 400;
+    font-size: 1.125rem;
+    color: var(--bruised-lavender);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s ease;
+    letter-spacing: -0.01em;
+  }
+
+  .vd-connect__links a:hover,
+  .vd-connect__links a:focus {
+    color: var(--faded-tangerine);
+  }
+
+  .vd-connect__links a::before {
+    content: '';
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--bruised-lavender);
+    opacity: 0.5;
+    flex-shrink: 0;
+    transition: background-color 0.3s ease;
+  }
+
+  .vd-connect__links a:hover::before,
+  .vd-connect__links a:focus::before {
+    background-color: var(--faded-tangerine);
+  }
+
+  .vd-connect__email a {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 1rem;
+    color: var(--dusty-rose);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(201, 160, 160, 0.3);
+    padding-bottom: 2px;
+    transition: border-color 0.3s ease, color 0.3s ease;
+  }
+
+  .vd-connect__email a:hover,
+  .vd-connect__email a:focus {
+    color: var(--faded-tangerine);
+    border-color: var(--faded-tangerine);
+  }
+
+  .vd-connect__follow {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 0.9375rem;
+    color: var(--muted-graphite);
+    line-height: 1.7;
+    max-width: 360px;
+    margin-top: 0.5rem;
+  }
+
+  /* --- Footer mark --- */
+  .vd-about__footer {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 3rem var(--section-pad-x) 4rem;
+  }
+
+  .vd-about__footer-mark {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.875rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--muted-graphite);
+    opacity: 0.35;
+  }
+
+  /* ============================================
+     RESPONSIVE: TABLET (600px+)
+     ============================================ */
+  @media (min-width: 600px) {
+    .vd-about {
+      --section-pad-x: 2.5rem;
+    }
+
+    /* Hero */
+    .vd-hero {
+      padding-top: 8rem;
+    }
+
+    /* Origin: side-by-side feel */
+    .vd-origin {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+
+    .vd-origin__body {
+      padding-left: 4rem;
+      border-left: var(--border-subtle);
+    }
+
+    /* Values: 2-col staggered */
+    .vd-values__grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .vd-values__card:nth-child(2) {
+      margin-top: 2.5rem;
+    }
+
+    .vd-values__card:nth-child(4) {
+      margin-top: 2.5rem;
+    }
+
+    .vd-values__card:nth-child(5) {
+      grid-column: 1 / 2;
+    }
+
+    /* Connect grid */
+    .vd-connect__grid {
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+    }
+  }
+
+  /* ============================================
+     RESPONSIVE: DESKTOP (960px+)
+     ============================================ */
+  @media (min-width: 960px) {
+    .vd-about {
+      --section-pad-x: 3.5rem;
+      --section-pad-y: 7rem;
+    }
+
+    /* Hero */
+    .vd-hero {
+      padding-top: 10rem;
+      padding-bottom: 4rem;
+    }
+
+    /* Origin layout */
+    .vd-origin {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .vd-origin__headline {
+      margin-bottom: 0;
+      position: sticky;
+      top: 2rem;
+    }
+
+    .vd-origin__body {
+      margin-left: 0;
+      padding-left: 3rem;
+    }
+
+    /* Values: staggered 2-col with more offset */
+    .vd-values__grid {
+      gap: 1.25rem;
+    }
+
+    .vd-values__card {
+      padding: 2.5rem 2.25rem;
+    }
+
+    .vd-values__card:nth-child(2) {
+      margin-top: 4rem;
+    }
+
+    .vd-values__card:nth-child(4) {
+      margin-top: 4rem;
+    }
+
+    /* Studio: side layout */
+    .vd-studio__layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 3rem;
+      align-items: end;
+    }
+
+    .vd-studio__image {
+      margin-bottom: 0;
+    }
+
+    /* Connect */
+    .vd-connect__grid {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  }
+
+  /* ============================================
+     RESPONSIVE: WIDE (1200px+)
+     ============================================ */
+  @media (min-width: 1200px) {
+    .vd-about {
+      --section-pad-x: 4rem;
+    }
+
+    .vd-hero__title {
+      font-size: 10rem;
+    }
+
+    .vd-values__card-name {
+      font-size: 1.375rem;
+    }
+  }
+</style>
+
+<!-- ============================================
+     VIBE DRIP — ABOUT PAGE
+     ============================================ -->
+<div class="vd-about">
+
+  <!-- ========== SECTION 1: HERO ========== -->
+  <section class="vd-section vd-hero" aria-label="Our Story">
+    <h1 class="vd-hero__title">
+      <span>vibe drip</span>
+      our<br>story
+    </h1>
+    <div class="vd-hero__image" role="img" aria-label="Brand atmosphere photograph placeholder">
+      <img src="images/about-hero.jpg" alt="Atmospheric rooftop view at night" style="width:100%;height:100%;object-fit:cover;">
+    </div>
+  </section>
+
+  <hr class="vd-divider">
+
+  <!-- ========== SECTION 2: BRAND ORIGIN ========== -->
+  <section class="vd-section vd-origin" aria-label="Brand Origin">
+    <div class="vd-origin__left">
+      <span class="vd-label">origin</span>
+      <h2 class="vd-origin__headline">born between hongdae alleyways and bedroom mood boards</h2>
+    </div>
+    <div class="vd-origin__body">
+      <p>Vibe Drip started with a feeling &mdash; that space between the last song at a live show and the walk home through empty streets. We wanted clothes that lived in that moment. Soft enough to sleep in, sharp enough to get noticed.</p>
+      <p>We draw from Seoul&rsquo;s underground fashion, music, and design scenes. Not as a costume, but as a conversation. Every piece is designed to get better with every wash, every wear, every late night.</p>
+      <p>This isn&rsquo;t fast fashion. We drop two collections a year. We price transparently. We make clothes for bodies, not binaries.</p>
+    </div>
+  </section>
+
+  <hr class="vd-divider">
+
+  <!-- ========== SECTION 3: BRAND VALUES ========== -->
+  <section class="vd-section vd-values" aria-label="Brand Values">
+    <div class="vd-values__header">
+      <span class="vd-label">what we believe</span>
+      <h2 class="vd-values__title">values</h2>
+    </div>
+
+    <div class="vd-values__grid">
+
+      <div class="vd-values__card">
+        <div class="vd-values__card-number">01</div>
+        <h3 class="vd-values__card-name">Fluidity Over Labels</h3>
+        <p class="vd-values__card-desc">Gender is a spectrum. Style is personal. Every piece is unisex by default.</p>
+      </div>
+
+      <div class="vd-values__card">
+        <div class="vd-values__card-number">02</div>
+        <h3 class="vd-values__card-name">Worn &gt; New</h3>
+        <p class="vd-values__card-desc">The best version of a Vibe Drip piece is the one that&rsquo;s been washed fifty times.</p>
+      </div>
+
+      <div class="vd-values__card">
+        <div class="vd-values__card-number">03</div>
+        <h3 class="vd-values__card-name">Seoul Roots, Everywhere Branches</h3>
+        <p class="vd-values__card-desc">Korean street culture is our origin point, not our costume.</p>
+      </div>
+
+      <div class="vd-values__card">
+        <div class="vd-values__card-number">04</div>
+        <h3 class="vd-values__card-name">Quiet Rebellion</h3>
+        <p class="vd-values__card-desc">We don&rsquo;t shout. We don&rsquo;t provoke for clicks. We just opted out of the obvious.</p>
+      </div>
+
+      <div class="vd-values__card">
+        <div class="vd-values__card-number">05</div>
+        <h3 class="vd-values__card-name">Soft is Strong</h3>
+        <p class="vd-values__card-desc">Pastels aren&rsquo;t passive. A washed pink hoodie with cargo pants is the hardest fit in the room.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="vd-divider">
+
+  <!-- ========== SECTION 4: THE SPACE / STUDIO ========== -->
+  <section class="vd-section vd-studio" aria-label="The Studio">
+    <span class="vd-label">behind the curtain</span>
+    <h2 class="vd-studio__headline">the space</h2>
+
+    <div class="vd-studio__layout">
+      <div class="vd-studio__image" role="img" aria-label="Studio photograph placeholder">
+        <img src="images/brand.jpg" alt="Seoul street at night" style="width:100%;height:100%;object-fit:cover;">
+      </div>
+      <p class="vd-studio__text">Designed between Seoul and the internet. Made for anywhere.</p>
+    </div>
+  </section>
+
+  <hr class="vd-divider">
+
+  <!-- ========== SECTION 5: CONNECT ========== -->
+  <section class="vd-section vd-connect" aria-label="Connect with us">
+    <span class="vd-label">stay close</span>
+    <h2 class="vd-connect__title">find us</h2>
+
+    <div class="vd-connect__grid">
+
+      <div class="vd-connect__group">
+        <div class="vd-connect__group-label">social</div>
+        <ul class="vd-connect__links">
+          <li><a href="https://instagram.com/vibedrip" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://tiktok.com/@vibedrip" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+        </ul>
+      </div>
+
+      <div class="vd-connect__group">
+        <div class="vd-connect__group-label">email</div>
+        <div class="vd-connect__email">
+          <a href="mailto:hello@vibedrip.co">hello@vibedrip.co</a>
+        </div>
+      </div>
+
+      <div class="vd-connect__group">
+        <div class="vd-connect__group-label">updates</div>
+        <p class="vd-connect__follow">Follow this site for new drops and updates.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER MARK ========== -->
+  <footer class="vd-about__footer">
+    <div class="vd-about__footer-mark">vibe drip &mdash; seoul &amp; beyond</div>
+  </footer>
+
+</div>
+
+</body>
+</html>

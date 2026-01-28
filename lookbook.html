@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lookbook SS26 — Vibe Drip</title>
+  <meta name="description" content="SS26 Lookbook — Tuned out, dialed in. Editorial photography from the latest Vibe Drip collection.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #1E1E24;
+    }
+
+    /* ---- Navigation ---- */
+    .vd-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10000;
+      background-color: #1E1E24;
+      border-bottom: 1px solid rgba(107, 107, 116, 0.18);
+    }
+
+    .vd-nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      height: 56px;
+    }
+
+    .vd-nav-wordmark {
+      font-family: 'Darker Grotesque', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #EDE8E3;
+      text-decoration: none;
+      line-height: 1;
+    }
+
+    .vd-nav-wordmark:hover {
+      color: #EDE8E3;
+    }
+
+    .vd-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .vd-nav-links a {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: #6B6B74;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .vd-nav-links a:hover {
+      color: #EDE8E3;
+    }
+
+    @media (max-width: 480px) {
+      .vd-nav-inner {
+        padding: 0 16px;
+        height: 50px;
+      }
+
+      .vd-nav-links {
+        gap: 18px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        flex-shrink: 0;
+      }
+
+      .vd-nav-links a {
+        font-size: 11px;
+        letter-spacing: 1.4px;
+        white-space: nowrap;
+      }
+
+      .vd-nav-wordmark {
+        font-size: 18px;
+        letter-spacing: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Shared navigation -->
+  <nav class="vd-nav" aria-label="Main navigation">
+    <div class="vd-nav-inner">
+      <a href="index.html" class="vd-nav-wordmark">VIBE DRIP</a>
+      <ul class="vd-nav-links">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="lookbook.html">Lookbook</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Original page content -->
+<!-- VIBE DRIP — LOOKBOOK PAGE — SS26 -->
+
+<style>
+  /* ========================================
+     FONTS
+     ======================================== */
+  @import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@900&family=Space+Grotesk:wght@500;700&family=Work+Sans:wght@300;400;600&display=swap');
+
+  /* ========================================
+     CSS CUSTOM PROPERTIES
+     ======================================== */
+  .vd-lookbook {
+    --vd-charcoal-void: #1E1E24;
+    --vd-deep-slate: #2E3038;
+    --vd-bruised-lavender: #B8A9C9;
+    --vd-washed-sage: #A3B5A6;
+    --vd-dusty-rose: #C9A0A0;
+    --vd-bone-white: #EDE8E3;
+    --vd-muted-graphite: #6B6B74;
+    --vd-faded-tangerine: #D4856A;
+
+    --font-headline: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+    --font-body: 'Work Sans', 'Segoe UI', Roboto, sans-serif;
+    --font-display: 'Darker Grotesque', 'Impact', sans-serif;
+  }
+
+  /* ========================================
+     RESET + BASE
+     ======================================== */
+  .vd-lookbook,
+  .vd-lookbook * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .vd-lookbook {
+    background-color: var(--vd-charcoal-void);
+    color: var(--vd-bone-white);
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-x: hidden;
+    position: relative;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* ========================================
+     FILM GRAIN OVERLAY
+     ======================================== */
+  .vd-lookbook::before {
+    content: '';
+    position: fixed;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background-image:
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.4'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 256px 256px;
+    opacity: 0.08;
+    pointer-events: none;
+    z-index: 1000;
+  }
+
+  /* ========================================
+     SECTION SPACING
+     ======================================== */
+  .vd-lookbook-section {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ========================================
+     HEADER SECTION
+     ======================================== */
+  .vd-header {
+    padding: 100px 40px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .vd-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 1px;
+    background: var(--vd-muted-graphite);
+    opacity: 0.4;
+  }
+
+  .vd-header-title {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: clamp(72px, 14vw, 180px);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    line-height: 0.85;
+    color: var(--vd-bone-white);
+    margin-bottom: 28px;
+    position: relative;
+  }
+
+  .vd-header-title span {
+    display: block;
+    position: relative;
+  }
+
+  .vd-header-season {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: clamp(13px, 1.6vw, 17px);
+    color: var(--vd-muted-graphite);
+    letter-spacing: 0.18em;
+    text-transform: lowercase;
+  }
+
+  .vd-header-rule {
+    display: block;
+    width: 40px;
+    height: 1px;
+    background: var(--vd-bruised-lavender);
+    margin: 24px auto 0;
+    opacity: 0.5;
+  }
+
+  /* ========================================
+     EDITORIAL GRID — MASONRY STYLE
+     ======================================== */
+  .vd-grid-wrapper {
+    padding: 60px 28px 40px;
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+
+  .vd-editorial-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: minmax(140px, auto);
+    gap: 14px;
+  }
+
+  /* Grid item base */
+  .vd-grid-item {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--vd-deep-slate);
+    border: 1px dashed rgba(184, 169, 201, 0.2);
+    display: flex;
+    align-items: flex-end;
+    transition: border-color 0.4s ease;
+  }
+
+  .vd-grid-item:hover {
+    border-color: rgba(184, 169, 201, 0.45);
+  }
+
+  .vd-grid-item img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+  }
+
+  /* Inner placeholder texture */
+  .vd-grid-item::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(
+        ellipse at 30% 40%,
+        rgba(184, 169, 201, 0.04) 0%,
+        transparent 70%
+      ),
+      linear-gradient(
+        135deg,
+        var(--vd-deep-slate) 0%,
+        rgba(30, 30, 36, 0.95) 100%
+      );
+    z-index: 0;
+  }
+
+  /* Crosshair center marker */
+  .vd-grid-item::after {
+    content: '+';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 28px;
+    color: var(--vd-muted-graphite);
+    opacity: 0.2;
+    z-index: 1;
+    line-height: 1;
+  }
+
+  /* ---- GRID PLACEMENT ---- */
+
+  /* Row 1: large (2/3) + tall narrow (1/3) */
+  .vd-grid-item--1 {
+    grid-column: 1 / 5;
+    grid-row: 1 / 3;
+    min-height: 380px;
+  }
+
+  .vd-grid-item--2 {
+    grid-column: 5 / 7;
+    grid-row: 1 / 4;
+    min-height: 480px;
+  }
+
+  /* Row 2: two equal medium */
+  .vd-grid-item--3 {
+    grid-column: 1 / 4;
+    grid-row: 3 / 5;
+    min-height: 300px;
+  }
+
+  .vd-grid-item--4 {
+    grid-column: 4 / 7;
+    grid-row: 4 / 6;
+    min-height: 300px;
+  }
+
+  /* Row 3: full-width panoramic */
+  .vd-grid-item--5 {
+    grid-column: 1 / 7;
+    grid-row: 6 / 8;
+    min-height: 260px;
+  }
+
+  /* Row 4: three equal small */
+  .vd-grid-item--6 {
+    grid-column: 1 / 3;
+    grid-row: 8 / 10;
+    min-height: 260px;
+  }
+
+  .vd-grid-item--7 {
+    grid-column: 3 / 5;
+    grid-row: 8 / 10;
+    min-height: 260px;
+  }
+
+  .vd-grid-item--8 {
+    grid-column: 5 / 7;
+    grid-row: 8 / 10;
+    min-height: 260px;
+  }
+
+  /* Row 5: tall narrow (1/3) + large (2/3) — flipped from row 1 */
+  .vd-grid-item--9 {
+    grid-column: 1 / 3;
+    grid-row: 10 / 13;
+    min-height: 420px;
+    display: none; /* hidden — only 8 items specified */
+  }
+
+  /* ---- CAPTION OVERLAY ---- */
+  .vd-grid-caption {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 20px 22px;
+    background: linear-gradient(
+      to top,
+      rgba(30, 30, 36, 0.92) 0%,
+      rgba(30, 30, 36, 0.6) 60%,
+      transparent 100%
+    );
+  }
+
+  .vd-grid-caption-text {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--vd-bone-white);
+    letter-spacing: 0.02em;
+    opacity: 0.85;
+  }
+
+  .vd-grid-caption-num {
+    display: inline-block;
+    font-family: var(--font-headline);
+    font-weight: 500;
+    font-size: 10px;
+    color: var(--vd-bruised-lavender);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    opacity: 0.7;
+  }
+
+  /* Panoramic caption — centered */
+  .vd-grid-item--5 .vd-grid-caption {
+    text-align: center;
+    padding: 28px 40px;
+  }
+
+  .vd-grid-item--5 .vd-grid-caption-text {
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+  }
+
+  /* ========================================
+     FILM STRIP DIVIDER
+     ======================================== */
+  .vd-film-strip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 50px 40px;
+    opacity: 0.25;
+  }
+
+  .vd-film-strip-hole {
+    width: 8px;
+    height: 8px;
+    border: 1px solid var(--vd-muted-graphite);
+    border-radius: 1px;
+  }
+
+  .vd-film-strip-line {
+    width: 60px;
+    height: 1px;
+    background: var(--vd-muted-graphite);
+  }
+
+  /* ========================================
+     BRAND QUOTE SECTION
+     ======================================== */
+  .vd-quote-section {
+    background: var(--vd-deep-slate);
+    padding: 100px 40px;
+    text-align: center;
+    position: relative;
+  }
+
+  .vd-quote-section::before,
+  .vd-quote-section::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 1px;
+    height: 40px;
+    background: var(--vd-bruised-lavender);
+    opacity: 0.25;
+  }
+
+  .vd-quote-section::before {
+    top: 0;
+  }
+
+  .vd-quote-section::after {
+    bottom: 0;
+  }
+
+  .vd-quote-mark {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 64px;
+    color: var(--vd-bruised-lavender);
+    opacity: 0.15;
+    line-height: 0.5;
+    margin-bottom: 24px;
+  }
+
+  .vd-quote-text {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: clamp(20px, 3.2vw, 34px);
+    line-height: 1.55;
+    color: var(--vd-bone-white);
+    max-width: 780px;
+    margin: 0 auto 32px;
+    letter-spacing: -0.01em;
+  }
+
+  .vd-quote-text em {
+    font-style: normal;
+    color: var(--vd-bruised-lavender);
+  }
+
+  .vd-quote-attribution {
+    font-family: var(--font-headline);
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: lowercase;
+    color: var(--vd-muted-graphite);
+  }
+
+  /* ========================================
+     SHOP THE LOOK CTA
+     ======================================== */
+  .vd-cta-section {
+    padding: 80px 40px 100px;
+    text-align: center;
+  }
+
+  .vd-cta-button {
+    display: inline-block;
+    font-family: var(--font-headline);
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--vd-charcoal-void);
+    background: var(--vd-faded-tangerine);
+    padding: 18px 52px;
+    border-radius: 100px;
+    text-decoration: none;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+
+  .vd-cta-button:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+    color: var(--vd-charcoal-void);
+    text-decoration: none;
+  }
+
+  .vd-cta-button:visited {
+    color: var(--vd-charcoal-void);
+  }
+
+  .vd-cta-sub {
+    display: block;
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 13px;
+    color: var(--vd-muted-graphite);
+    margin-top: 18px;
+    letter-spacing: 0.08em;
+  }
+
+  /* ========================================
+     BOTTOM BRAND STAMP
+     ======================================== */
+  .vd-brand-stamp {
+    padding: 40px 40px 60px;
+    text-align: center;
+    border-top: 1px solid rgba(107, 107, 116, 0.15);
+  }
+
+  .vd-brand-stamp-logo {
+    font-family: var(--font-headline);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--vd-bone-white);
+    opacity: 0.25;
+  }
+
+  .vd-brand-stamp-sub {
+    font-family: var(--font-body);
+    font-weight: 300;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--vd-muted-graphite);
+    opacity: 0.35;
+    margin-top: 6px;
+  }
+
+  /* ========================================
+     COLOR ACCENT VARIATIONS — SUBTLE TOP BORDER
+     ======================================== */
+  .vd-grid-item--1 { border-top: 2px solid rgba(184, 169, 201, 0.25); }
+  .vd-grid-item--2 { border-left: 2px solid rgba(163, 181, 166, 0.25); }
+  .vd-grid-item--3 { border-top: 2px solid rgba(201, 160, 160, 0.2); }
+  .vd-grid-item--4 { border-top: 2px solid rgba(163, 181, 166, 0.2); }
+  .vd-grid-item--5 { border-top: 2px solid rgba(184, 169, 201, 0.15); border-bottom: 2px solid rgba(184, 169, 201, 0.15); }
+  .vd-grid-item--6 { border-top: 2px solid rgba(212, 133, 106, 0.2); }
+  .vd-grid-item--7 { border-top: 2px solid rgba(201, 160, 160, 0.2); }
+  .vd-grid-item--8 { border-top: 2px solid rgba(163, 181, 166, 0.2); }
+
+  /* ========================================
+     RESPONSIVE — TABLET
+     ======================================== */
+  @media (max-width: 900px) {
+    .vd-header {
+      padding: 70px 28px 50px;
+    }
+
+    .vd-grid-wrapper {
+      padding: 40px 20px 30px;
+    }
+
+    .vd-editorial-grid {
+      grid-template-columns: repeat(2, 1fr);
+      grid-auto-rows: minmax(120px, auto);
+      gap: 10px;
+    }
+
+    /* Re-layout for tablet: 2 columns */
+    .vd-grid-item--1 {
+      grid-column: 1 / 3;
+      grid-row: auto;
+      min-height: 320px;
+    }
+
+    .vd-grid-item--2 {
+      grid-column: 1 / 3;
+      grid-row: auto;
+      min-height: 380px;
+    }
+
+    .vd-grid-item--3 {
+      grid-column: 1 / 2;
+      grid-row: auto;
+      min-height: 280px;
+    }
+
+    .vd-grid-item--4 {
+      grid-column: 2 / 3;
+      grid-row: auto;
+      min-height: 280px;
+    }
+
+    .vd-grid-item--5 {
+      grid-column: 1 / 3;
+      grid-row: auto;
+      min-height: 220px;
+    }
+
+    .vd-grid-item--6,
+    .vd-grid-item--7 {
+      grid-column: auto;
+      grid-row: auto;
+      min-height: 240px;
+    }
+
+    .vd-grid-item--8 {
+      grid-column: 1 / 3;
+      grid-row: auto;
+      min-height: 240px;
+    }
+
+    .vd-quote-section {
+      padding: 70px 28px;
+    }
+  }
+
+  /* ========================================
+     RESPONSIVE — MOBILE
+     ======================================== */
+  @media (max-width: 580px) {
+    .vd-header {
+      padding: 56px 20px 40px;
+    }
+
+    .vd-grid-wrapper {
+      padding: 30px 14px 20px;
+    }
+
+    .vd-editorial-grid {
+      grid-template-columns: 1fr;
+      grid-auto-rows: minmax(100px, auto);
+      gap: 10px;
+    }
+
+    .vd-grid-item--1,
+    .vd-grid-item--2,
+    .vd-grid-item--3,
+    .vd-grid-item--4,
+    .vd-grid-item--5,
+    .vd-grid-item--6,
+    .vd-grid-item--7,
+    .vd-grid-item--8 {
+      grid-column: 1 / -1;
+      grid-row: auto;
+      min-height: 240px;
+    }
+
+    .vd-grid-item--5 {
+      min-height: 200px;
+    }
+
+    .vd-grid-item--6,
+    .vd-grid-item--7,
+    .vd-grid-item--8 {
+      min-height: 220px;
+    }
+
+    .vd-grid-caption {
+      padding: 16px 18px;
+    }
+
+    .vd-grid-caption-text {
+      font-size: 12.5px;
+    }
+
+    .vd-grid-item--5 .vd-grid-caption-text {
+      font-size: 13.5px;
+    }
+
+    .vd-quote-section {
+      padding: 56px 22px;
+    }
+
+    .vd-quote-text {
+      font-size: 20px;
+    }
+
+    .vd-cta-section {
+      padding: 56px 22px 70px;
+    }
+
+    .vd-cta-button {
+      padding: 16px 40px;
+      font-size: 13px;
+    }
+
+    .vd-film-strip {
+      padding: 36px 20px;
+    }
+  }
+
+  /* ========================================
+     ACCESSIBILITY — REDUCED MOTION
+     ======================================== */
+  @media (prefers-reduced-motion: reduce) {
+    .vd-cta-button {
+      transition: none;
+    }
+
+    .vd-grid-item {
+      transition: none;
+    }
+  }
+
+  /* ========================================
+     HIGH CONTRAST MODE SUPPORT
+     ======================================== */
+  @media (prefers-contrast: high) {
+    .vd-grid-item {
+      border-style: solid;
+      border-color: var(--vd-muted-graphite);
+    }
+
+    .vd-grid-caption-text {
+      opacity: 1;
+    }
+
+    .vd-header-season {
+      color: var(--vd-bone-white);
+    }
+  }
+</style>
+
+<div class="vd-lookbook" role="main" aria-label="Vibe Drip SS26 Lookbook">
+
+  <!-- ============================
+       HEADER
+       ============================ -->
+  <section class="vd-lookbook-section vd-header" aria-label="Lookbook header">
+    <h1 class="vd-header-title">
+      <span>lookbook</span>
+    </h1>
+    <p class="vd-header-season">ss26 &mdash; tuned out, dialed in</p>
+    <span class="vd-header-rule" aria-hidden="true"></span>
+  </section>
+
+  <!-- ============================
+       EDITORIAL GRID
+       ============================ -->
+  <section class="vd-lookbook-section vd-grid-wrapper" aria-label="Lookbook editorial grid">
+    <div class="vd-editorial-grid" role="list">
+
+      <!-- 1. Large — rooftop golden hour -->
+      <article class="vd-grid-item vd-grid-item--1" role="listitem" aria-label="Look 1: Rooftop golden hour editorial">
+        <img src="images/hero.jpg" alt="Rooftop golden hour editorial">
+        <div class="vd-grid-caption">
+          <span class="vd-grid-caption-num">look 01</span>
+          <p class="vd-grid-caption-text">rooftop golden hour &mdash; haze hoodie, phantom cargos, signal chains</p>
+        </div>
+      </article>
+
+      <!-- 2. Tall — full phantom -->
+      <article class="vd-grid-item vd-grid-item--2" role="listitem" aria-label="Look 2: Full phantom layered outfit">
+        <img src="images/lookbook-solo.jpg" alt="Full phantom layered outfit">
+        <div class="vd-grid-caption">
+          <span class="vd-grid-caption-num">look 02</span>
+          <p class="vd-grid-caption-text">full phantom &mdash; mesh layer under static tee, lowkey trousers</p>
+        </div>
+      </article>
+
+      <!-- 3. Medium — dreamstate -->
+      <article class="vd-grid-item vd-grid-item--3" role="listitem" aria-label="Look 3: Dreamstate button-up outfit">
+        <img src="images/product-hoodie.jpg" alt="Dreamstate button-up outfit">
+        <div class="vd-grid-caption">
+          <span class="vd-grid-caption-num">look 03</span>
+          <p class="vd-grid-caption-text">dreamstate button-up, drift parachute pants, lowcloud hat</p>
+        </div>
+      </article>
+
+      <!-- 4. Medium — worn-in denim -->
+      <article class="vd-grid-item vd-grid-item--4" role="listitem" aria-label="Look 4: Worn-in denim and mesh">
+        <img src="images/product-cargo.jpg" alt="Worn-in denim and mesh">
+        <div class="vd-grid-caption">
+          <span class="vd-grid-caption-num">look 04</span>
+          <p class="vd-grid-caption-text">worn-in denim, phantom mesh, trace rings</p>
+        </div>
+      </article>
+
+      <!-- 5. Panoramic — the squad -->
+      <article class="vd-grid-item vd-grid-item--5" role="listitem" aria-label="Look 5: Group shot, Hongdae after dark">
+        <img src="images/lookbook-group.jpg" alt="The squad, Hongdae after dark">
+        <div class="vd-grid-caption">
+          <span class="vd-grid-caption-num">look 05</span>
+          <p class="vd-grid-caption-text">the squad &mdash; full vibe drip, hongdae after dark</p>
+        </div>
+      </article>
+
+      <!-- 6. Small — signal chain detail -->
+      <article class="vd-grid-item vd-grid-item--6" role="listitem" aria-label="Look 6: Signal chain jewelry detail">
+        <img src="images/product-necklace.jpg" alt="Signal chain jewelry detail">
+        <div class="vd-grid-caption">
+          <span class="vd-grid-caption-num">look 06</span>
+          <p class="vd-grid-caption-text">signal chain detail &mdash; three chains, zero rules</p>
+        </div>
+      </article>
+
+      <!-- 7. Small — accessories -->
+      <article class="vd-grid-item vd-grid-item--7" role="listitem" aria-label="Look 7: Hat and crossbody bag essentials">
+        <img src="images/category-accessories.jpg" alt="Hat and crossbody bag essentials">
+        <div class="vd-grid-caption">
+          <span class="vd-grid-caption-num">look 07</span>
+          <p class="vd-grid-caption-text">lowcloud hat + murmur crossbody &mdash; the essentials</p>
+        </div>
+      </article>
+
+      <!-- 8. Small — static tee close-up -->
+      <article class="vd-grid-item vd-grid-item--8" role="listitem" aria-label="Look 8: Static tee close-up with hangul print">
+        <img src="images/product-tee.jpg" alt="Static tee close-up">
+        <div class="vd-grid-caption">
+          <span class="vd-grid-caption-num">look 08</span>
+          <p class="vd-grid-caption-text">static tee close-up &mdash; cracked ink, hangul print</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============================
+       FILM STRIP DIVIDER
+       ============================ -->
+  <div class="vd-film-strip" aria-hidden="true">
+    <span class="vd-film-strip-hole"></span>
+    <span class="vd-film-strip-hole"></span>
+    <span class="vd-film-strip-line"></span>
+    <span class="vd-film-strip-hole"></span>
+    <span class="vd-film-strip-hole"></span>
+    <span class="vd-film-strip-line"></span>
+    <span class="vd-film-strip-hole"></span>
+    <span class="vd-film-strip-hole"></span>
+  </div>
+
+  <!-- ============================
+       BRAND QUOTE
+       ============================ -->
+  <section class="vd-lookbook-section vd-quote-section" aria-label="Brand quote">
+    <div class="vd-quote-mark" aria-hidden="true">&ldquo;</div>
+    <blockquote class="vd-quote-text">
+      styled not styled. <em>soft on purpose.</em> somewhere between a nap and a night out.
+    </blockquote>
+    <p class="vd-quote-attribution">&mdash; vibe drip, ss26</p>
+  </section>
+
+  <!-- ============================
+       FILM STRIP DIVIDER
+       ============================ -->
+  <div class="vd-film-strip" aria-hidden="true">
+    <span class="vd-film-strip-hole"></span>
+    <span class="vd-film-strip-hole"></span>
+    <span class="vd-film-strip-line"></span>
+    <span class="vd-film-strip-hole"></span>
+    <span class="vd-film-strip-hole"></span>
+    <span class="vd-film-strip-line"></span>
+    <span class="vd-film-strip-hole"></span>
+    <span class="vd-film-strip-hole"></span>
+  </div>
+
+  <!-- ============================
+       SHOP THE LOOK CTA
+       ============================ -->
+  <section class="vd-lookbook-section vd-cta-section" aria-label="Shop the collection">
+    <a href="shop.html" class="vd-cta-button" role="link">shop the collection</a>
+    <span class="vd-cta-sub">all pieces available now</span>
+  </section>
+
+  <!-- ============================
+       BRAND STAMP
+       ============================ -->
+  <footer class="vd-brand-stamp" aria-label="Brand footer">
+    <p class="vd-brand-stamp-logo">vibe drip</p>
+    <p class="vd-brand-stamp-sub">seoul soft. street hard.</p>
+  </footer>
+
+</div>
+
+</body>
+</html>

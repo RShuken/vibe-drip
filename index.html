@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibe Drip — Korean-Inspired Streetwear</title>
+  <meta name="description" content="Korean-inspired GenZ grunge streetwear. Soft meets sharp. Gender-fluid pieces designed between Seoul and the internet.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #1E1E24;
+    }
+
+    /* ---- Navigation ---- */
+    .vd-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10000;
+      background-color: #1E1E24;
+      border-bottom: 1px solid rgba(107, 107, 116, 0.18);
+    }
+
+    .vd-nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      height: 56px;
+    }
+
+    .vd-nav-wordmark {
+      font-family: 'Darker Grotesque', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #EDE8E3;
+      text-decoration: none;
+      line-height: 1;
+    }
+
+    .vd-nav-wordmark:hover {
+      color: #EDE8E3;
+    }
+
+    .vd-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .vd-nav-links a {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: #6B6B74;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .vd-nav-links a:hover {
+      color: #EDE8E3;
+    }
+
+    @media (max-width: 480px) {
+      .vd-nav-inner {
+        padding: 0 16px;
+        height: 50px;
+      }
+
+      .vd-nav-links {
+        gap: 18px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        flex-shrink: 0;
+      }
+
+      .vd-nav-links a {
+        font-size: 11px;
+        letter-spacing: 1.4px;
+        white-space: nowrap;
+      }
+
+      .vd-nav-wordmark {
+        font-size: 18px;
+        letter-spacing: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Shared navigation -->
+  <nav class="vd-nav" aria-label="Main navigation">
+    <div class="vd-nav-inner">
+      <a href="index.html" class="vd-nav-wordmark">VIBE DRIP</a>
+      <ul class="vd-nav-links">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="lookbook.html">Lookbook</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Original page content -->
+<style>
+  /* ========================================
+     VIBE DRIP — Homepage Custom HTML Block
+     Korean-Inspired GenZ Grunge Streetwear
+     ======================================== */
+
+  @import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Space+Grotesk:wght@400;600;700&family=Work+Sans:wght@300;400;500;600&display=swap');
+
+  /* --- Custom Properties --- */
+  :root {
+    --charcoal-void: #1E1E24;
+    --deep-slate: #2E3038;
+    --bruised-lavender: #B8A9C9;
+    --washed-sage: #A3B5A6;
+    --dusty-rose: #C9A0A0;
+    --powder-haze: #A8B8C8;
+    --bone-white: #EDE8E3;
+    --muted-graphite: #6B6B74;
+    --faded-tangerine: #D4856A;
+  }
+
+  /* --- Reset & Base --- */
+  .vd-homepage * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .vd-homepage {
+    font-family: 'Work Sans', sans-serif;
+    color: var(--bone-white);
+    background-color: var(--charcoal-void);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    line-height: 1.6;
+  }
+
+  /* --- Noise / Grain Texture Overlay --- */
+  .vd-grain::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.045;
+    background-image:
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 180px 180px;
+  }
+
+  .vd-grain {
+    position: relative;
+  }
+
+  .vd-grain > * {
+    position: relative;
+    z-index: 2;
+  }
+
+  /* --- Typography --- */
+  .vd-display {
+    font-family: 'Darker Grotesque', sans-serif;
+    font-weight: 900;
+  }
+
+  .vd-headline {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+  }
+
+  .vd-body {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
+  }
+
+  /* --- Placeholder Image Blocks --- */
+  .vd-placeholder {
+    border: 2px dashed var(--muted-graphite);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(46, 48, 56, 0.6);
+    color: var(--muted-graphite);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  /* --- Buttons --- */
+  .vd-btn-primary {
+    display: inline-block;
+    background-color: var(--faded-tangerine);
+    color: var(--charcoal-void);
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 16px 40px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+  }
+
+  .vd-btn-primary:hover {
+    background-color: #e0956f;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(212, 133, 106, 0.3);
+  }
+
+  /* --- Section Shared --- */
+  .vd-section {
+    width: 100%;
+    padding: 80px 24px;
+  }
+
+  .vd-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  /* ======================
+     1. HERO SECTION
+     ====================== */
+  .vd-hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--charcoal-void);
+    padding: 60px 24px;
+  }
+
+  .vd-hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .vd-hero-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .vd-hero-title {
+    font-family: 'Darker Grotesque', sans-serif;
+    font-weight: 900;
+    font-size: clamp(72px, 14vw, 160px);
+    line-height: 0.85;
+    letter-spacing: -3px;
+    color: var(--bone-white);
+    text-transform: uppercase;
+  }
+
+  .vd-hero-tagline {
+    font-family: 'Darker Grotesque', sans-serif;
+    font-weight: 700;
+    font-size: clamp(24px, 4vw, 42px);
+    color: var(--bruised-lavender);
+    letter-spacing: 4px;
+    text-transform: lowercase;
+  }
+
+  .vd-hero-subtitle {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 300;
+    font-size: clamp(14px, 2vw, 18px);
+    color: var(--muted-graphite);
+    max-width: 460px;
+    letter-spacing: 0.5px;
+  }
+
+  .vd-hero-cta {
+    margin-top: 12px;
+  }
+
+  .vd-hero-image {
+    width: 100%;
+    max-width: 600px;
+    height: 400px;
+    border-radius: 4px;
+  }
+
+  /* ======================
+     2. FEATURED PRODUCTS
+     ====================== */
+  .vd-products {
+    background-color: var(--charcoal-void);
+  }
+
+  .vd-section-label {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600;
+    font-size: clamp(28px, 4vw, 40px);
+    color: var(--bone-white);
+    text-transform: lowercase;
+    letter-spacing: 1px;
+    margin-bottom: 48px;
+  }
+
+  .vd-section-label .vd-accent-dot {
+    color: var(--faded-tangerine);
+  }
+
+  .vd-products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .vd-product-card {
+    background-color: var(--deep-slate);
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid transparent;
+    transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.3s ease;
+  }
+
+  .vd-product-card:hover {
+    border-color: rgba(184, 169, 201, 0.35);
+    box-shadow: 0 0 30px rgba(184, 169, 201, 0.1);
+    transform: translateY(-4px);
+  }
+
+  .vd-product-image {
+    width: 100%;
+    height: 400px;
+  }
+
+  .vd-product-info {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .vd-product-name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--bone-white);
+    letter-spacing: 0.5px;
+  }
+
+  .vd-product-price {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: var(--faded-tangerine);
+  }
+
+  .vd-product-tagline {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 300;
+    font-size: 14px;
+    color: var(--muted-graphite);
+    font-style: italic;
+  }
+
+  /* ======================
+     3. BRAND STATEMENT
+     ====================== */
+  .vd-brand {
+    background-color: var(--charcoal-void);
+    padding: 100px 24px;
+  }
+
+  .vd-brand-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .vd-brand-text {
+    padding-right: 20px;
+  }
+
+  .vd-brand-quote {
+    font-family: 'Darker Grotesque', sans-serif;
+    font-weight: 700;
+    font-size: clamp(26px, 3.5vw, 38px);
+    line-height: 1.25;
+    color: var(--bone-white);
+    margin-bottom: 28px;
+  }
+
+  .vd-brand-quote .vd-highlight {
+    color: var(--bruised-lavender);
+  }
+
+  .vd-brand-body {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--muted-graphite);
+  }
+
+  .vd-brand-body .vd-sage {
+    color: var(--washed-sage);
+    font-weight: 500;
+  }
+
+  .vd-brand-image {
+    width: 100%;
+    height: 480px;
+    border-radius: 4px;
+  }
+
+  /* ======================
+     4. CATEGORY BROWSE
+     ====================== */
+  .vd-categories {
+    background-color: var(--deep-slate);
+  }
+
+  .vd-categories-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .vd-category-card {
+    position: relative;
+    height: 360px;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .vd-category-bg {
+    width: 100%;
+    height: 100%;
+    border: 2px dashed var(--muted-graphite);
+    background-color: rgba(30, 30, 36, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted-graphite);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .vd-category-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      180deg,
+      rgba(30, 30, 36, 0.1) 0%,
+      rgba(30, 30, 36, 0.85) 100%
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 32px 24px;
+    transition: background 0.3s ease;
+  }
+
+  .vd-category-card:hover .vd-category-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(30, 30, 36, 0.2) 0%,
+      rgba(30, 30, 36, 0.92) 100%
+    );
+  }
+
+  .vd-category-name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    color: var(--bone-white);
+    margin-bottom: 12px;
+  }
+
+  .vd-category-link {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 500;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--faded-tangerine);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.3s ease;
+    padding-bottom: 2px;
+  }
+
+  .vd-category-card:hover .vd-category-link {
+    border-bottom-color: var(--faded-tangerine);
+  }
+
+  /* ======================
+     5. NEWSLETTER SIGNUP
+     ====================== */
+  .vd-newsletter {
+    background-color: var(--charcoal-void);
+    text-align: center;
+    padding: 100px 24px;
+  }
+
+  .vd-newsletter-title {
+    font-family: 'Darker Grotesque', sans-serif;
+    font-weight: 900;
+    font-size: clamp(42px, 8vw, 72px);
+    color: var(--bone-white);
+    text-transform: lowercase;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+  }
+
+  .vd-newsletter-sub {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 300;
+    font-size: 16px;
+    color: var(--muted-graphite);
+    max-width: 480px;
+    margin: 0 auto 40px auto;
+    line-height: 1.6;
+  }
+
+  .vd-newsletter-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    max-width: 520px;
+    margin: 0 auto 20px auto;
+    flex-wrap: wrap;
+  }
+
+  .vd-newsletter-input {
+    flex: 1;
+    min-width: 240px;
+    padding: 16px 24px;
+    border-radius: 50px;
+    border: 1px solid var(--muted-graphite);
+    background-color: var(--deep-slate);
+    color: var(--bone-white);
+    font-family: 'Work Sans', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
+  }
+
+  .vd-newsletter-input::placeholder {
+    color: var(--muted-graphite);
+  }
+
+  .vd-newsletter-input:focus {
+    border-color: var(--bruised-lavender);
+  }
+
+  .vd-newsletter-note {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    color: var(--muted-graphite);
+    margin-top: 8px;
+    opacity: 0.7;
+  }
+
+  /* ======================
+     6. FOOTER
+     ====================== */
+  .vd-footer {
+    background-color: var(--charcoal-void);
+    border-top: 1px solid rgba(107, 107, 116, 0.2);
+    padding: 48px 24px 36px 24px;
+  }
+
+  .vd-footer-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .vd-footer-wordmark {
+    font-family: 'Darker Grotesque', sans-serif;
+    font-weight: 900;
+    font-size: 32px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--bone-white);
+  }
+
+  .vd-footer-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+  }
+
+  .vd-footer-links li a {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--muted-graphite);
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .vd-footer-links li a:hover {
+    color: var(--bone-white);
+  }
+
+  .vd-footer-social {
+    display: flex;
+    gap: 20px;
+  }
+
+  .vd-social-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid var(--muted-graphite);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted-graphite);
+    font-family: 'Work Sans', sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    transition: border-color 0.3s ease, color 0.3s ease;
+  }
+
+  .vd-social-icon:hover {
+    border-color: var(--bruised-lavender);
+    color: var(--bruised-lavender);
+  }
+
+  .vd-footer-copy {
+    font-family: 'Work Sans', sans-serif;
+    font-weight: 300;
+    font-size: 12px;
+    color: var(--muted-graphite);
+    opacity: 0.6;
+    letter-spacing: 0.5px;
+  }
+
+  /* --- Divider Element --- */
+  .vd-divider {
+    width: 60px;
+    height: 2px;
+    background-color: var(--faded-tangerine);
+    margin: 0 auto;
+    opacity: 0.6;
+  }
+
+  /* ======================
+     RESPONSIVE — TABLET
+     ====================== */
+  @media (max-width: 960px) {
+    .vd-products-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .vd-products-grid .vd-product-card:last-child {
+      grid-column: 1 / -1;
+      max-width: 50%;
+      justify-self: center;
+    }
+
+    .vd-brand-inner {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+
+    .vd-brand-text {
+      padding-right: 0;
+      text-align: center;
+    }
+
+    .vd-brand-image {
+      height: 360px;
+    }
+
+    .vd-categories-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .vd-categories-grid .vd-category-card:last-child {
+      grid-column: 1 / -1;
+      max-width: 50%;
+      justify-self: center;
+    }
+
+    .vd-category-card {
+      height: 280px;
+    }
+  }
+
+  /* ======================
+     RESPONSIVE — MOBILE
+     ====================== */
+  @media (max-width: 640px) {
+    .vd-section {
+      padding: 60px 20px;
+    }
+
+    .vd-hero {
+      min-height: auto;
+      padding: 80px 20px 60px 20px;
+    }
+
+    .vd-hero-title {
+      letter-spacing: -1px;
+    }
+
+    .vd-hero-image {
+      height: 280px;
+    }
+
+    .vd-products-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .vd-products-grid .vd-product-card:last-child {
+      max-width: 100%;
+      grid-column: auto;
+    }
+
+    .vd-product-image {
+      height: 320px;
+    }
+
+    .vd-brand {
+      padding: 60px 20px;
+    }
+
+    .vd-brand-image {
+      height: 280px;
+    }
+
+    .vd-categories-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .vd-categories-grid .vd-category-card:last-child {
+      max-width: 100%;
+      grid-column: auto;
+    }
+
+    .vd-category-card {
+      height: 240px;
+    }
+
+    .vd-newsletter {
+      padding: 60px 20px;
+    }
+
+    .vd-newsletter-form {
+      flex-direction: column;
+    }
+
+    .vd-newsletter-input {
+      width: 100%;
+      min-width: unset;
+    }
+
+    .vd-btn-primary {
+      width: 100%;
+      text-align: center;
+    }
+
+    .vd-footer-links {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+  }
+</style>
+
+<!-- ==========================================
+     VIBE DRIP — Homepage
+     Korean-Inspired GenZ Grunge Streetwear
+     ========================================== -->
+
+<div class="vd-homepage">
+
+  <!-- =====================
+       1. HERO SECTION
+       ===================== -->
+  <section class="vd-hero vd-grain">
+    <div class="vd-hero-inner">
+      <div class="vd-hero-content">
+        <h1 class="vd-hero-title">VIBE DRIP</h1>
+        <p class="vd-hero-tagline">worn in. never out.</p>
+        <p class="vd-hero-subtitle">Korean-inspired streetwear for the soft and the sharp</p>
+        <div class="vd-hero-cta">
+          <a href="shop.html" class="vd-btn-primary">SHOP THE DROP</a>
+        </div>
+      </div>
+      <img src="images/hero.jpg" alt="Korean streetwear model in dark urban setting" class="vd-hero-image" style="width:100%;max-width:600px;height:400px;object-fit:cover;border-radius:4px;">
+    </div>
+  </section>
+
+  <!-- =====================
+       2. FEATURED PRODUCTS
+       ===================== -->
+  <section class="vd-section vd-products">
+    <div class="vd-inner">
+      <h2 class="vd-section-label">new arrivals<span class="vd-accent-dot">.</span></h2>
+      <div class="vd-products-grid">
+
+        <!-- Product 1 -->
+        <div class="vd-product-card">
+          <img src="images/product-hoodie.jpg" alt="Haze Oversized Hoodie" class="vd-product-image" style="width:100%;height:400px;object-fit:cover;">
+          <div class="vd-product-info">
+            <h3 class="vd-product-name">Haze Oversized Hoodie</h3>
+            <span class="vd-product-price">$88</span>
+            <span class="vd-product-tagline">"the one that gets softer every wash"</span>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="vd-product-card">
+          <img src="images/product-cargo.jpg" alt="Phantom Wide-Leg Cargo Pants" class="vd-product-image" style="width:100%;height:400px;object-fit:cover;">
+          <div class="vd-product-info">
+            <h3 class="vd-product-name">Phantom Wide-Leg Cargo Pants</h3>
+            <span class="vd-product-price">$92</span>
+            <span class="vd-product-tagline">"six pockets. zero excuses"</span>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="vd-product-card">
+          <img src="images/product-necklace.jpg" alt="Signal Chain Link Necklace Set" class="vd-product-image" style="width:100%;height:400px;object-fit:cover;">
+          <div class="vd-product-info">
+            <h3 class="vd-product-name">Signal Chain Link Necklace Set</h3>
+            <span class="vd-product-price">$38</span>
+            <span class="vd-product-tagline">"three chains. instant layers"</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       3. BRAND STATEMENT
+       ===================== -->
+  <section class="vd-brand vd-grain">
+    <div class="vd-brand-inner">
+      <div class="vd-brand-text">
+        <div class="vd-divider" style="margin: 0 0 32px 0;"></div>
+        <p class="vd-brand-quote">
+          born between <span class="vd-highlight">hongdae alleyways</span> and bedroom mood boards. vibe drip is what happens when <span class="vd-highlight">soft meets sharp.</span>
+        </p>
+        <p class="vd-brand-body">
+          <span class="vd-sage">Seoul roots. everywhere branches.</span><br>
+          Gender-fluid streetwear that gets better with every wash.
+        </p>
+      </div>
+      <img src="images/brand.jpg" alt="Seoul street at night with neon signs" class="vd-brand-image" style="width:100%;height:480px;object-fit:cover;border-radius:4px;">
+    </div>
+  </section>
+
+  <!-- =====================
+       4. CATEGORY BROWSE
+       ===================== -->
+  <section class="vd-section vd-categories">
+    <div class="vd-inner">
+      <div class="vd-categories-grid">
+
+        <!-- Category: Tops -->
+        <a href="shop.html" class="vd-category-card">
+          <img src="images/category-tops.jpg" alt="Tops collection" class="vd-category-bg" style="width:100%;height:100%;object-fit:cover;position:absolute;top:0;left:0;">
+          <div class="vd-category-overlay">
+            <span class="vd-category-name">TOPS</span>
+            <span class="vd-category-link">Browse Collection</span>
+          </div>
+        </a>
+
+        <!-- Category: Bottoms -->
+        <a href="shop.html" class="vd-category-card">
+          <img src="images/category-bottoms.jpg" alt="Bottoms collection" class="vd-category-bg" style="width:100%;height:100%;object-fit:cover;position:absolute;top:0;left:0;">
+          <div class="vd-category-overlay">
+            <span class="vd-category-name">BOTTOMS</span>
+            <span class="vd-category-link">Browse Collection</span>
+          </div>
+        </a>
+
+        <!-- Category: Accessories -->
+        <a href="shop.html" class="vd-category-card">
+          <img src="images/category-accessories.jpg" alt="Accessories collection" class="vd-category-bg" style="width:100%;height:100%;object-fit:cover;position:absolute;top:0;left:0;">
+          <div class="vd-category-overlay">
+            <span class="vd-category-name">ACCESSORIES</span>
+            <span class="vd-category-link">Browse Collection</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================
+       5. NEWSLETTER SIGNUP
+       ===================== -->
+  <section class="vd-newsletter vd-grain">
+    <div class="vd-inner">
+      <h2 class="vd-newsletter-title">join the drip</h2>
+      <p class="vd-newsletter-sub">new drops, lookbooks, and vibes &mdash; straight to your inbox. no spam, we promise.</p>
+      <div class="vd-newsletter-form">
+        <input type="email" class="vd-newsletter-input" placeholder="your email address" disabled>
+        <a href="#" class="vd-btn-primary">SUBSCRIBE</a>
+      </div>
+      <p class="vd-newsletter-note">Follow this site via WordPress.com to get updates</p>
+    </div>
+  </section>
+
+  <!-- =====================
+       6. FOOTER
+       ===================== -->
+  <footer class="vd-footer">
+    <div class="vd-footer-inner">
+      <span class="vd-footer-wordmark">VIBE DRIP</span>
+      <ul class="vd-footer-links">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="lookbook.html">Lookbook</a></li>
+      </ul>
+      <div class="vd-footer-social">
+        <a href="#" class="vd-social-icon" aria-label="Instagram">IG</a>
+        <a href="#" class="vd-social-icon" aria-label="TikTok">TK</a>
+      </div>
+      <p class="vd-footer-copy">&copy; 2026 Vibe Drip. Seoul soft. Street hard.</p>
+    </div>
+  </footer>
+
+</div>
+
+</body>
+</html>
