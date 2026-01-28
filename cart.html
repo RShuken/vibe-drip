@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Bag — Vibe Drip</title>
+  <meta name="description" content="Your shopping bag. Review items before checkout.">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #1E1E24;
+    }
+
+    /* ---- Navigation ---- */
+    .vd-nav {
+      position: sticky;
+      top: 0;
+      z-index: 10000;
+      background-color: #1E1E24;
+      border-bottom: 1px solid rgba(107, 107, 116, 0.18);
+    }
+
+    .vd-nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      height: 56px;
+    }
+
+    .vd-nav-wordmark {
+      font-family: 'Darker Grotesque', sans-serif;
+      font-weight: 900;
+      font-size: 22px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #EDE8E3;
+      text-decoration: none;
+      line-height: 1;
+    }
+
+    .vd-nav-wordmark:hover {
+      color: #EDE8E3;
+    }
+
+    .vd-nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .vd-nav-links a {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 500;
+      font-size: 12px;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+      color: #6B6B74;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .vd-nav-links a:hover {
+      color: #EDE8E3;
+    }
+
+    @media (max-width: 480px) {
+      .vd-nav-inner {
+        padding: 0 16px;
+        height: 50px;
+      }
+
+      .vd-nav-links {
+        gap: 18px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        flex-shrink: 0;
+      }
+
+      .vd-nav-links a {
+        font-size: 11px;
+        letter-spacing: 1.4px;
+        white-space: nowrap;
+      }
+
+      .vd-nav-wordmark {
+        font-size: 18px;
+        letter-spacing: 2px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Shared navigation -->
+  <nav class="vd-nav" aria-label="Main navigation">
+    <div class="vd-nav-inner">
+      <a href="index.html" class="vd-nav-wordmark">VIBE DRIP</a>
+      <ul class="vd-nav-links">
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="lookbook.html">Lookbook</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="cart.html">Cart</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Original page content -->
+<style>
+/* ============================================
+   VIBE DRIP — CART PAGE: "YOUR BAG"
+   Korean-Inspired GenZ Grunge/Alt Streetwear
+   WordPress Custom HTML Block (No JS)
+   ============================================ */
+
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;700;900&family=Space+Grotesk:wght@500;700&family=Work+Sans:wght@300;400;500;600&display=swap');
+
+/* CSS Custom Properties */
+:root {
+  --vd-charcoal-void: #1E1E24;
+  --vd-deep-slate: #2E3038;
+  --vd-bruised-lavender: #B8A9C9;
+  --vd-washed-sage: #A3B5A6;
+  --vd-dusty-rose: #C9A0A0;
+  --vd-bone-white: #EDE8E3;
+  --vd-muted-graphite: #6B6B74;
+  --vd-faded-tangerine: #D4856A;
+  --font-headline: 'Space Grotesk', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Work Sans', 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Darker Grotesque', 'Impact', sans-serif;
+}
+
+/* ---- SCOPED RESET ---- */
+.vd-cart *,
+.vd-cart *::before,
+.vd-cart *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.vd-cart {
+  background-color: var(--vd-charcoal-void);
+  color: var(--vd-bone-white);
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.65;
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ---- NOISE / GRAIN OVERLAY ---- */
+.vd-cart::before {
+  content: "";
+  position: fixed;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0.35;
+}
+
+.vd-cart::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: repeating-conic-gradient(
+    rgba(237, 232, 227, 0.01) 0%,
+    transparent 0.5%,
+    transparent 1%
+  );
+  pointer-events: none;
+  z-index: 9998;
+}
+
+/* ---- LAYOUT CONTAINER ---- */
+.vd-cart-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ============================================
+   SECTION 1: PAGE HEADER
+   ============================================ */
+.vd-cart-header {
+  text-align: center;
+  padding: 80px 0 48px;
+  border-bottom: 1px solid rgba(184, 169, 201, 0.15);
+}
+
+.vd-cart-header__title {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(3.5rem, 10vw, 7rem);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 0.85;
+  color: var(--vd-bone-white);
+  margin-bottom: 20px;
+}
+
+.vd-cart-header__title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: var(--vd-bruised-lavender);
+  margin: 24px auto 0;
+  opacity: 0.6;
+}
+
+.vd-cart-header__count {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: clamp(0.875rem, 2vw, 1.0625rem);
+  color: var(--vd-muted-graphite);
+  letter-spacing: 0.06em;
+  margin-top: 20px;
+}
+
+/* ============================================
+   SECTION 2: MAIN LAYOUT (ITEMS + SUMMARY)
+   ============================================ */
+.vd-cart-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 48px;
+  padding: 48px 0 64px;
+  align-items: start;
+}
+
+/* ---- CART ITEMS COLUMN ---- */
+.vd-cart-items {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- SINGLE CART ITEM ---- */
+.vd-cart-item {
+  display: flex;
+  gap: 24px;
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(184, 169, 201, 0.08);
+  align-items: flex-start;
+}
+
+.vd-cart-item:first-child {
+  padding-top: 0;
+}
+
+.vd-cart-item:last-child {
+  border-bottom: none;
+}
+
+/* Product Image Placeholder */
+.vd-cart-item__image {
+  width: 120px;
+  height: 120px;
+  min-width: 120px;
+  border: 2px dashed rgba(107, 107, 116, 0.35);
+  background: var(--vd-deep-slate);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.vd-cart-item__image::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(184, 169, 201, 0.03) 0%,
+    transparent 50%,
+    rgba(163, 181, 166, 0.03) 100%
+  );
+  pointer-events: none;
+}
+
+.vd-cart-item__image-text {
+  font-family: var(--font-headline);
+  font-weight: 500;
+  font-size: 0.5625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--vd-muted-graphite);
+  opacity: 0.5;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Product Info (Middle) */
+.vd-cart-item__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.vd-cart-item__name {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--vd-bone-white);
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+
+.vd-cart-item__variant {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: var(--vd-muted-graphite);
+  letter-spacing: 0.01em;
+}
+
+.vd-cart-item__category {
+  font-family: var(--font-headline);
+  font-weight: 500;
+  font-size: 0.625rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--vd-muted-graphite);
+  opacity: 0.7;
+  margin-top: 4px;
+}
+
+/* Right Column (Qty, Price, Remove) */
+.vd-cart-item__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  min-width: 100px;
+}
+
+.vd-cart-item__qty {
+  font-family: var(--font-headline);
+  font-weight: 500;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--vd-bone-white);
+  background: rgba(184, 169, 201, 0.1);
+  border: 1px solid rgba(184, 169, 201, 0.15);
+  border-radius: 100px;
+  padding: 5px 16px;
+  white-space: nowrap;
+}
+
+.vd-cart-item__price {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--vd-bruised-lavender);
+  letter-spacing: 0.01em;
+}
+
+.vd-cart-item__remove {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.75rem;
+  color: var(--vd-dusty-rose);
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  text-decoration: none;
+  border: none;
+  background: none;
+}
+
+.vd-cart-item__remove:hover {
+  opacity: 0.6;
+}
+
+/* ============================================
+   SECTION 3: ORDER SUMMARY
+   ============================================ */
+.vd-cart-summary {
+  background: var(--vd-deep-slate);
+  border: 1px solid rgba(184, 169, 201, 0.08);
+  border-radius: 8px;
+  padding: 32px 28px;
+  position: sticky;
+  top: 24px;
+}
+
+.vd-cart-summary__heading {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--vd-bone-white);
+  letter-spacing: 0.02em;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(184, 169, 201, 0.1);
+}
+
+.vd-cart-summary__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.vd-cart-summary__label {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: var(--vd-muted-graphite);
+  letter-spacing: 0.02em;
+}
+
+.vd-cart-summary__value {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: var(--vd-bone-white);
+  letter-spacing: 0.01em;
+}
+
+.vd-cart-summary__value--muted {
+  color: var(--vd-muted-graphite);
+  font-weight: 400;
+  font-style: italic;
+  font-size: 0.8125rem;
+}
+
+.vd-cart-summary__divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(184, 169, 201, 0.12);
+  margin: 16px 0;
+  border: none;
+}
+
+.vd-cart-summary__row--total {
+  padding: 12px 0 4px;
+}
+
+.vd-cart-summary__label--total {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--vd-bone-white);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.vd-cart-summary__value--total {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--vd-bone-white);
+  letter-spacing: 0.01em;
+}
+
+/* ============================================
+   SECTION 4: CHECKOUT BUTTON + MVP NOTICE
+   ============================================ */
+.vd-cart-checkout {
+  margin-top: 28px;
+}
+
+.vd-cart-checkout__btn {
+  display: block;
+  width: 100%;
+  background: var(--vd-faded-tangerine);
+  color: var(--vd-charcoal-void);
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 18px 24px;
+  border-radius: 100px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.vd-cart-checkout__btn:hover {
+  background-color: #e0956f;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(212, 133, 106, 0.3);
+}
+
+/* MVP Notice Box */
+.vd-cart-notice {
+  margin-top: 20px;
+  background: var(--vd-deep-slate);
+  border: 1px solid rgba(184, 169, 201, 0.06);
+  border-left: 2px solid var(--vd-bruised-lavender);
+  border-radius: 0 6px 6px 0;
+  padding: 16px 18px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.vd-cart-notice__icon {
+  font-family: var(--font-headline);
+  font-weight: 700;
+  font-size: 0.75rem;
+  color: var(--vd-bruised-lavender);
+  background: rgba(184, 169, 201, 0.12);
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+
+.vd-cart-notice__content {
+  flex: 1;
+}
+
+.vd-cart-notice__text {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.8125rem;
+  color: var(--vd-muted-graphite);
+  line-height: 1.55;
+}
+
+.vd-cart-notice__link {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: var(--font-headline);
+  font-weight: 500;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--vd-faded-tangerine);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.vd-cart-notice__link:hover {
+  opacity: 0.7;
+}
+
+/* ============================================
+   SECTION 5: FOOTER TAGLINE
+   ============================================ */
+.vd-cart-footer {
+  text-align: center;
+  padding: 48px 0 64px;
+  border-top: 1px solid rgba(184, 169, 201, 0.06);
+}
+
+.vd-cart-footer__text {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--vd-muted-graphite);
+  opacity: 0.5;
+}
+
+/* ============================================
+   RESPONSIVE BREAKPOINTS
+   ============================================ */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .vd-cart-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .vd-cart-summary {
+    position: static;
+  }
+
+  .vd-cart-header {
+    padding: 60px 0 36px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 560px) {
+  .vd-cart-inner {
+    padding: 0 16px;
+  }
+
+  .vd-cart-header {
+    padding: 48px 0 28px;
+  }
+
+  .vd-cart-header__title {
+    font-size: clamp(2.8rem, 14vw, 4.5rem);
+  }
+
+  .vd-cart-item {
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px 0;
+  }
+
+  .vd-cart-item__image {
+    width: 100%;
+    height: 140px;
+    min-width: unset;
+  }
+
+  .vd-cart-item__actions {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-width: unset;
+    gap: 12px;
+  }
+
+  .vd-cart-summary {
+    padding: 24px 20px;
+  }
+
+  .vd-cart-checkout__btn {
+    padding: 16px 20px;
+  }
+
+  .vd-cart-notice {
+    padding: 14px 14px;
+  }
+
+  .vd-cart-footer {
+    padding: 36px 0 48px;
+  }
+}
+</style>
+
+<!-- ============================================
+     VIBE DRIP — CART PAGE
+     "YOUR BAG"
+     ============================================ -->
+<div class="vd-cart">
+  <div class="vd-cart-inner">
+
+    <!-- ======== PAGE HEADER ======== -->
+    <header class="vd-cart-header">
+      <h1 class="vd-cart-header__title">YOUR BAG</h1>
+      <p class="vd-cart-header__count">3 items</p>
+    </header>
+
+    <!-- ======== MAIN LAYOUT: ITEMS + SUMMARY ======== -->
+    <div class="vd-cart-layout">
+
+      <!-- ======== CART ITEMS COLUMN ======== -->
+      <div class="vd-cart-items" role="list" aria-label="Cart items">
+
+        <!-- ──────────────────────────────
+             ITEM 1: Haze Oversized Hoodie
+             ────────────────────────────── -->
+        <div class="vd-cart-item" role="listitem">
+          <div class="vd-cart-item__image">
+            <span class="vd-cart-item__image-text">PRODUCT<br>IMAGE</span>
+          </div>
+          <div class="vd-cart-item__info">
+            <h2 class="vd-cart-item__name">Haze Oversized Hoodie</h2>
+            <span class="vd-cart-item__variant">Faded Lilac / M</span>
+            <span class="vd-cart-item__category">Tops</span>
+          </div>
+          <div class="vd-cart-item__actions">
+            <span class="vd-cart-item__qty">Qty: 1</span>
+            <span class="vd-cart-item__price">$88</span>
+            <span class="vd-cart-item__remove">Remove</span>
+          </div>
+        </div>
+
+        <!-- ──────────────────────────────
+             ITEM 2: Phantom Wide-Leg Cargo Pants
+             ────────────────────────────── -->
+        <div class="vd-cart-item" role="listitem">
+          <div class="vd-cart-item__image">
+            <span class="vd-cart-item__image-text">PRODUCT<br>IMAGE</span>
+          </div>
+          <div class="vd-cart-item__info">
+            <h2 class="vd-cart-item__name">Phantom Wide-Leg Cargo Pants</h2>
+            <span class="vd-cart-item__variant">Dust Black / L</span>
+            <span class="vd-cart-item__category">Bottoms</span>
+          </div>
+          <div class="vd-cart-item__actions">
+            <span class="vd-cart-item__qty">Qty: 1</span>
+            <span class="vd-cart-item__price">$92</span>
+            <span class="vd-cart-item__remove">Remove</span>
+          </div>
+        </div>
+
+        <!-- ──────────────────────────────
+             ITEM 3: Signal Chain Link Necklace Set
+             ────────────────────────────── -->
+        <div class="vd-cart-item" role="listitem">
+          <div class="vd-cart-item__image">
+            <span class="vd-cart-item__image-text">PRODUCT<br>IMAGE</span>
+          </div>
+          <div class="vd-cart-item__info">
+            <h2 class="vd-cart-item__name">Signal Chain Link Necklace Set</h2>
+            <span class="vd-cart-item__variant">Brushed Silver / One Size</span>
+            <span class="vd-cart-item__category">Accessories</span>
+          </div>
+          <div class="vd-cart-item__actions">
+            <span class="vd-cart-item__qty">Qty: 1</span>
+            <span class="vd-cart-item__price">$38</span>
+            <span class="vd-cart-item__remove">Remove</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ======== ORDER SUMMARY COLUMN ======== -->
+      <aside class="vd-cart-summary" aria-label="Order summary">
+        <h2 class="vd-cart-summary__heading">Order Summary</h2>
+
+        <div class="vd-cart-summary__row">
+          <span class="vd-cart-summary__label">Subtotal</span>
+          <span class="vd-cart-summary__value">$218.00</span>
+        </div>
+
+        <div class="vd-cart-summary__row">
+          <span class="vd-cart-summary__label">Shipping</span>
+          <span class="vd-cart-summary__value vd-cart-summary__value--muted">Calculated at checkout</span>
+        </div>
+
+        <div class="vd-cart-summary__row">
+          <span class="vd-cart-summary__label">Estimated Tax</span>
+          <span class="vd-cart-summary__value vd-cart-summary__value--muted">&mdash;</span>
+        </div>
+
+        <div class="vd-cart-summary__divider"></div>
+
+        <div class="vd-cart-summary__row vd-cart-summary__row--total">
+          <span class="vd-cart-summary__label vd-cart-summary__label--total">Total</span>
+          <span class="vd-cart-summary__value vd-cart-summary__value--total">$218.00</span>
+        </div>
+
+        <!-- Checkout Button + MVP Notice -->
+        <div class="vd-cart-checkout">
+          <div class="vd-cart-checkout__btn" role="button" aria-label="Proceed to checkout">PROCEED TO CHECKOUT</div>
+
+          <div class="vd-cart-notice">
+            <div class="vd-cart-notice__icon">*</div>
+            <div class="vd-cart-notice__content">
+              <p class="vd-cart-notice__text">This is an MVP preview. Full checkout with payment processing is coming soon. Follow us for launch updates.</p>
+              <a href="shop.html" class="vd-cart-notice__link">Continue Shopping &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+
+    </div>
+
+    <!-- ======== FOOTER TAGLINE ======== -->
+    <footer class="vd-cart-footer">
+      <p class="vd-cart-footer__text">vibe drip &mdash; worn in. never out.</p>
+    </footer>
+
+  </div>
+</div>
+
+</body>
+</html>
